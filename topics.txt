@@ -1,0 +1,18 @@
+# Kids Educational Video Topics
+# One topic per line. Lines starting with # are ignored.
+
+Why is the sky blue
+How do airplanes fly
+Why do we dream
+What are black holes
+How do volcanoes erupt
+Why do chameleons change color
+How does the internet work
+What causes rainbows
+Why do stars twinkle
+How do fish breathe underwater
+What is gravity
+Why does the moon change shape
+How do plants make food
+What causes earthquakes
+Why do we need to sleep
